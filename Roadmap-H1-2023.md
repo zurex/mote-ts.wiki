@@ -5,6 +5,7 @@
 ## Editor
 
 - [ ] Support slash command
+- [ ] Table view
 
 ## Website
 
