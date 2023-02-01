@@ -5,6 +5,7 @@
 
 ## Editor
 
+- [ ] Markdown
 - [ ] Support slash command
 - [ ] Table view
 
